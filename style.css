@@ -1,12 +1,15 @@
 .container{
-    background-color: coral;
+    background-color: orangered;
     height: 100vh;
    align-items: center;
    justify-content: center;
+   padding: 5px 5px;
    }
    button{
     width: 100px;
     height: 80px;
-    background-color: darkgrey;
-    border-color:lightsalmon;
-   }a
+    background-color:white;
+    border-color:darkgray;
+    font-size: large;
+    font-weight: 600;
+   }
