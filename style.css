@@ -1,3 +1,5 @@
+
+
 .container{
     background-color: orangered;
     height: 100vh;
@@ -13,3 +15,8 @@
     font-size: large;
     font-weight: 600;
    }
+   input{
+width: 370px;
+padding:20px;
+   }
+   
